@@ -1,0 +1,82 @@
+기준 시각(한국시간): 2026-12-12 23:45
+
+[시세: 종가 기준, 1일·1주·1개월 변화]
+S&P 500: 7066.2 | 1일 0.28% | 1주 -3.16% | 1개월 -7.26%
+나스닥: 23588.0 | 1일 1.09% | 1주 -2.48% | 1개월 -7.38%
+코스피: 5064.3 | 1일 -5.36% | 1주 -3.38% | 1개월 -5.21%
+상하이종합: 3629.1 | 1일 -0.65% | 1주 0.29% | 1개월 -0.73%
+항셍: 22227.4 | 1일 -0.88% | 1주 -0.20% | 1개월 -7.42%
+닛케이: 57564.6 | 1일 -3.76% | 1주 -3.97% | 1개월 -6.01%
+VIX: 23.250 | 1일 -11.36% | 1주 7.29% | 1개월 24.33%
+구리: 5.464 | 1일 -0.20% | 1주 -2.04% | 1개월 -12.92%
+WTI 원유: 77.200 | 1일 -5.75% | 1주 -7.16% | 1개월 -10.78%
+브렌트유: 83.040 | 1일 -7.92% | 1주 -9.37% | 1개월 -10.48%
+천연가스: 3.971 | 1일 -0.08% | 1주 10.80% | 1개월 23.51%
+금: 3743.7 | 1일 -0.06% | 1주 -1.05% | 1개월 -6.42%
+은: 43.682 | 1일 -0.50% | 1주 -4.38% | 1개월 -15.80%
+밀: 560.3 | 1일 3.56% | 1주 0.49% | 1개월 -6.55%
+옥수수: 444.0 | 1일 2.84% | 1주 -0.11% | 1개월 -0.89%
+미 10년물 금리(%): 4.883 | 1일 -5bp | 1주 -14bp | 1개월 -12bp
+미 3개월물(%): 4.245 | 1일 0bp | 1주 3bp | 1개월 13bp
+달러인덱스: 105.5 | 1일 -0.17% | 1주 0.57% | 1개월 2.51%
+원/달러: 1323.7 | 1일 -0.17% | 1주 0.59% | 1개월 -0.76%
+엔/달러: 161.4 | 1일 0.17% | 1주 0.27% | 1개월 1.02%
+위안/달러: 6.676 | 1일 -0.03% | 1주 0.09% | 1개월 0.09%
+호주달러: 0.653 | 1일 0.51% | 1주 -0.92% | 1개월 -4.13%
+비트코인: 48094.5 | 1일 2.48% | 1주 1.46% | 1개월 -19.97%
+미 반도체 ETF: 133.8 | 1일 3.89% | 1주 -2.80% | 1개월 -13.93%
+삼성전자: 175900.0 | 1일 -5.89% | 1주 -6.83% | 1개월 -15.43%
+SK하이닉스: 1165000.0 | 1일 -8.12% | 1주 -7.02% | 1개월 -7.10%
+엔비디아: 127.5 | 1일 1.56% | 1주 -8.13% | 1개월 -26.59%
+현대차: 271500.0 | 1일 -2.34% | 1주 0.74% | 1개월 1.88%
+POSCO홀딩스: 277000.0 | 1일 -3.15% | 1주 6.33% | 1개월 0.73%
+한화에어로스페이스: 700000.0 | 1일 -3.05% | 1주 -2.91% | 1개월 7.03%
+HD한국조선해양: 252500.0 | 1일 -0.39% | 1주 4.12% | 1개월 6.09%
+LG에너지솔루션: 330000.0 | 1일 -2.94% | 1주 6.28% | 1개월 0.15%
+KB금융: 143400.0 | 1일 -6.40% | 1주 -3.95% | 1개월 -5.53%
+
+[참고 뉴스 헤드라인(국내·해외)]
+- '엔스케일 쇼크' 나스닥 3%↓, 엔비디아 5%대 급락[뉴욕마감] (머니투데이)
+- 뉴욕증시 11일 마감, 나스닥 1.09% 반등…다우는 4만 8,993.88 (제민일보)
+- [해외시황] 뉴욕증시, 반도체株 반발 매수세 유입에 '혼조'…나스닥 1.09%↑ (프라임경제)
+- ANA Holdings (TSE:9202) Stock May Trade At A Discount On Earnings (Yahoo Finance)
+- Ugly Week Despite Friday's Tech Bounce; 7 Stocks To Watch (Investor's Business Daily)
+- The stock market is losing its most important asset. Investors should be worried. (Yahoo Finance)
+- [주간증시분석] 코스피 5000선 붕괴 위기…두 번의 검은 금요일, 산타랠리는 물 건너갔나 (강릉뉴스)
+- 트럼프 관세·통화·AI투자 우려...美증시↓·코스피 5064 추락 (브레이크뉴스)
+- 2주 연속 ‘검은 금요일’…코스피 반등 열쇠는 (JTBC)
+- 美 긴축 경계·외국인 이탈 vs 수출 네고…환율 1320~1350원 공방 전망 (세계비즈)
+- 석유 최고가격 리터당 60원 인하…민생안정·정유업계 수출 경쟁력 동시 고려 (에너지데일리)
+- 원/달러 환율, 강달러·위험회피 심리에 1,335원 돌파 (씬짜오베트남)
+- Euro rebounds above 1.0800 as falling Treasury yields undermine dollar; bears eye downside options (VT Markets)
+- Stocks and Bond Yields Hit Long-Term Highs — Where Should New Investors Invest? (AOL.com)
+- Treasury Rates Today: December 11, 2026 (Forbes)
+- 한양대구리병원 로봇수술 비용 ‘최고’…10개중 ‘8개’ (데일리메디)
+- 중국이 다시 쓰는 글로벌 원자재 지형도 (네이버페이 머니스토리)
+- 마덴 1%대 상승 마감 구리·금 광산 데이터 주목 (재경일보)
+- Gold vs silver vs copper: What lies ahead for these three metals in 2027? Expert decodes outlook, key levels (Livemint)
+- Southern Copper stock gets Morgan Stanley Equal-Weight rating (ad-hoc-news.de)
+- India: Copper prices decline as LME weakens; scrap market remains resilient amid supply constraints (BigMint)
+- 이란 전쟁 완화 기대감에 12월11일 국제유가 하락 (에너지신문)
+- 반도체 하루 만에 부활, 브로드컴 9% 치솟았다…유가 폭락에 에너지주는 '털썩' (콕스뉴스)
+- ‘19년 집권’ 네타냐후 실각…“유가·금리·증시 나비효과 주목” [투자360] (헤럴드경제)
+- “Lasting Improvements”? ExxonMobil Is Up 27% in 2026, but Oil Is Sliding. Take Profits, or Buy More? (TIKR.com)
+- Oil prices fall 4%, hitting lowest level since August (Fox News)
+- BOE Report Daily Wrap – Oil prices tumble more than 6%, B.C. unveils new royalty framework and Greenfire shareholder challenges Strathcona deal (BOE Report)
+- “프랑스·이탈리아도 제쳤다”…중국은 왜 이렇게 금을 사 모을까 [디브리핑] (헤럴드경제)
+- 베트남 금값, 12일 오후 SJC 금괴 70만 동 상승… PNJ 금반지 300만 동 급등 (굿모닝베트남미디어)
+- 세계금협회 “2027년 금값 최대 20% 오를 수 있다” (재경일보)
+- This Fed Rate Hike May Be A Policy Mistake (Real Investment Advice)
+- Fed rate hike could benefit savers but raise credit card costs (WTOP News)
+- Why Is Arthur Hayes Buying Altcoins Days After a Fed Rate Hike? (BeInCrypto)
+- 화웨이 상반기 순익 36.77% 감소…중국 데이터센터 어센드 출하 57.2만개 (토큰포스트)
+- [숏폼뉴스] 세계경제지표 2026년 12월 둘째 주 (기호일보)
+- Foreign experts express confidence in China's economic outlook (巴士的報)
+- China maintains its food production growth momentum, with agricultural technology demonstrating its strength. (Vietnam.vn)
+- How new quality productive forces are transforming China's economy (CGTN)
+- AI 메모리 반도체 호황은 언제 꺾일까 [갭 월드] (서울경제)
+- 필라델피아 반도체 지수란? 삼성전자·SK하이닉스 투자자가 주목해야 하는 이유 (톱스타뉴스)
+- 최근 내수경기 진단과 정책과제 - 반도체 주도 성장과 체감경기 간 괴리를 중심으로 (KDI 경제교육정보센터)
+- Lattice Semiconductor SVP Erhaan Shaikh sells $214,127 in stock (Investing.com)
+- Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 (The Globe and Mail)
+- Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You. (The Motley Fool)
