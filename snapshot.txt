@@ -1,0 +1,83 @@
+기준 시각(한국시간): 2026-12-20 05:35
+
+[시세: 종가 기준, 1일·1주·1개월 변화]
+S&P 500: 7301.3 | 1일 1.46% | 1주 3.33% | 1개월 -0.30%
+나스닥: 24888.2 | 1일 1.92% | 1주 5.51% | 1개월 1.88%
+코스피: 5150.5 | 1일 -0.06% | 1주 1.70% | 1개월 0.25%
+상하이종합: 3619.7 | 1일 0.10% | 1주 -0.26% | 1개월 1.18%
+항셍: 22006.6 | 1일 0.61% | 1주 -0.99% | 1개월 -3.66%
+닛케이: 60482.3 | 1일 1.20% | 1주 5.07% | 1개월 2.47%
+VIX: 17.390 | 1일 -14.67% | 1주 -25.20% | 1개월 -38.85%
+구리: 5.450 | 1일 0.71% | 1주 1.13% | 1개월 -3.70%
+WTI 원유: 80.690 | 1일 -1.01% | 1주 4.52% | 1개월 -3.09%
+브렌트유: 87.800 | 1일 -2.07% | 1주 3.57% | 1개월 -4.51%
+천연가스: 3.571 | 1일 -1.00% | 1주 -10.07% | 1개월 5.90%
+금: 3677.9 | 1일 -1.52% | 1주 -1.76% | 1개월 -1.71%
+은: 43.139 | 1일 -0.42% | 1주 -0.35% | 1개월 -4.13%
+밀: 550.5 | 1일 -0.36% | 1주 2.95% | 1개월 -3.42%
+옥수수: 441.3 | 1일 -0.06% | 1주 3.28% | 1개월 1.32%
+미 10년물 금리(%): 4.979 | 1일 1bp | 1주 10bp | 1개월 -9bp
+미 3개월물(%): 4.290 | 1일 1bp | 1주 4bp | 1개월 15bp
+달러인덱스: 106.4 | 1일 0.37% | 1주 0.88% | 1개월 2.49%
+원/달러: 1347.0 | 1일 0.61% | 1주 1.79% | 1개월 0.91%
+엔/달러: 161.8 | 1일 -0.23% | 1주 0.14% | 1개월 1.50%
+위안/달러: 6.695 | 1일 -0.15% | 1주 0.25% | 1개월 0.43%
+호주달러: 0.646 | 1일 0.25% | 1주 -0.94% | 1개월 -2.92%
+비트코인: 46983.7 | 1일 2.80% | 1주 2.82% | 1개월 -20.80%
+미 반도체 ETF: 148.7 | 1일 -0.03% | 1주 11.21% | 1개월 4.86%
+삼성전자: 178100.0 | 1일 -0.50% | 1주 1.25% | 1개월 -9.55%
+SK하이닉스: 1225000.0 | 1일 0.08% | 1주 5.15% | 1개월 3.55%
+엔비디아: 141.2 | 1일 2.50% | 1주 10.73% | 1개월 -6.45%
+현대차: 272500.0 | 1일 2.83% | 1주 0.37% | 1개월 1.87%
+POSCO홀딩스: 274000.0 | 1일 1.48% | 1주 -1.08% | 1개월 5.59%
+한화에어로스페이스: 627000.0 | 1일 -1.10% | 1주 -10.43% | 1개월 -0.63%
+HD한국조선해양: 252500.0 | 1일 4.55% | 1주 0.00% | 1개월 9.31%
+LG에너지솔루션: 352500.0 | 1일 -1.67% | 1주 6.82% | 1개월 16.72%
+KB금융: 137500.0 | 1일 0.15% | 1주 -4.11% | 1개월 -10.07%
+
+[참고 뉴스 헤드라인(국내·해외)]
+- [주간 월가 레이더] 美 근원물가 3.3% 시험대…산타랠리냐, 85년 만의 연말 약세냐 (포커스온경제)
+- [뉴욕증시 주간결산] AI주 사흘 반등에 나스닥 5.5%↑…엔비디아 10.7%·오라클 24% 급등 (더페어)
+- 뉴욕증시 급반등에 '산타랠리' 기대…코스피도 연말 상승장 열릴까 (전남일보|진일보)
+- If You Had Invested $10,000 in Amazon Stock 20 Years Ago, Here's How Much You'd Have Today (The Motley Fool)
+- 32 Years Ago, Warren Buffett Explained Why He Wouldn't Buy Nike Stock. That Logic Still Holds Today. (The Motley Fool)
+- After Three Big Market Days, 17 Stocks In Buy Zones (Investor's Business Daily)
+- [증시 UP&DOWN] 코스피 5200선 안착 시도…삼성물산·네이버 등 주목 (포인트데일리)
+- 코스피와 코스닥 지수가 큰 폭으로 하락하며 거래를 시작한 23일 서울 중구 하나은행 본점 딜링룸 스크린에 지수들이 표시돼 있다. (사진=연합뉴스) (전자신문)
+- 연말 산타랠리 끝내 안 오나…증권가 "산타는 저점에서 출발" (더구루)
+- 1300원대 중반으로 오른 환율…美 물가·엔화 향방 주목[주간외환전망] (이데일리)
+- [오늘 금시세] 12월 18일 순금 1돈 얼마? (금강일보)
+- 2027년 원/달러화 1,300원 내외에서 안정적 흐름... 강달러 하반기 완화 예상 (CNC NEWS)
+- US Treasury yields near 5% as Anthropic helps pay its landlord’s interest (Antigua News)
+- Weekly Market Review: 14 to 18 December (Buttondown)
+- Real estate stocks rise alongside broader markets; 2027 may hold positive surprises (TradingView)
+- BCA “실물자산 강세장 끝나간다”…원자재 투자 비중 축소 (Investing.com 한국어)
+- 효성중공업, 美 JV 선수금 2조6000억…구리값 2만원은 변수 (블로터)
+- 알루미늄 시장은 심각한 공급 부족을 겪고 있으며, 이로 인해 생산 비용이 상승하고 있습니다. (Vietnam.vn)
+- Market projections for 2027 copper prices diverge amid volatile fundamentals (BigMint)
+- Copper Price December 21 2026 (Robinhood)
+- Gold, silver prices buy range - Gold near ₹1.23 lk/10g, silver at ₹1.4 lk/kg; MOSL's Navneet Damani sets key levels (Livemint)
+- [ET특징주]대한항공, 국제유가 급락에 상승세 (전자신문)
+- 전국 휘발유 1833.5원…31주째 하락 (전남일보|진일보)
+- 이란 해상환적 감시 강화 등에 12월18일 국제유가 상승 (에너지신문)
+- Colorado drivers see ‘fragile’ relief at the pump — just in time for Christmas travel (SummitDaily.com)
+- Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i (LinkedIn)
+- Gas prices on the rise across SoCal (2 Urban Girls)
+- [속보] 국제 금값(금시세) '풀썩', 온스당 3600달러선 아래로…시세 하락 흐름 속 12월 미국 금리 향방 '촉각' (CBC뉴스)
+- 중동 위기에 국제유가 급등…한국 경제도 타격 불가피 (JTBC)
+- [금시세] 국제 금값 순금 18k 등 가격은? (게임톡)
+- Bill Ackman warns Fed policy could trigger US recession, urges 3% inflation target (Crypto Briefing)
+- Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk (24/7 Wall St.)
+- NAB brings forward rate cut tip amid rising jobless rate (The Nightly)
+- 열병식 너머의 북한, 커피와 스마트폰으로 읽다 (KPI뉴스)
+- 중국, 韓·美·EU 합성고무 반덤핑 관세 5년 연장 (OBC 뉴스)
+- 중국 경제: 2027년 성장 전망과 위험 요인 - 뉴스 및 통계 (IndexBox)
+- Mexico’s President travels 21 hours to China in economy class (24 News HD)
+- Deputy Minister of Economy: Meetings to be held in China to boost exports of Georgian products (1TV.GE)
+- Ras Al Khaimah and China discuss prospects for economic partnerships (Gulf Today)
+- ‘53만전자’ 초유의 전망 나왔다…해킹 뚫릴수록 “반도체 더 필요해” 증권가가 주목한 것은 (서울경제)
+- 마이크론 주가 6.2% 하락, 사상 최대 실적에도 왜? 삼성전자·SK하이닉스 전망 (미디어원)
+- 반도체 업황 하락 사이클 진입 경고…메모리 가격 1분기 정점 관측 (기독일보)
+- Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant? (The Motley Fool)
+- Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure (Simply Wall St)
+- Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth (The Globe and Mail)
