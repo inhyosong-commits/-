@@ -1,0 +1,83 @@
+기준 시각(한국시간): 2027-01-02 16:35
+
+[시세: 종가 기준, 1일·1주·1개월 변화]
+S&P 500: 7265.6 | 1일 -0.90% | 1주 -1.53% | 1개월 -1.87%
+나스닥: 24493.2 | 1일 -0.96% | 1주 -2.14% | 1개월 -1.24%
+코스피: 5177.8 | 1일 -1.16% | 1주 0.08% | 1개월 -0.83%
+상하이종합: 3611.0 | 1일 0.76% | 1주 0.76% | 1개월 -1.55%
+항셍: 22773.5 | 1일 0.22% | 1주 0.80% | 1개월 -0.12%
+닛케이: 61060.5 | 1일 0.50% | 1주 1.44% | 1개월 1.17%
+VIX: 17.690 | 1일 5.17% | 1주 12.82% | 1개월 -8.15%
+구리: 6.026 | 1일 10.92% | 1주 11.37% | 1개월 9.48%
+WTI 원유: 80.640 | 1일 5.61% | 1주 -0.80% | 1개월 -6.68%
+브렌트유: 90.260 | 1일 3.71% | 1주 -0.43% | 1개월 -4.78%
+천연가스: 2.697 | 1일 -1.86% | 1주 -23.88% | 1개월 -22.61%
+금: 3588.9 | 1일 1.56% | 1주 -0.82% | 1개월 -1.07%
+은: 42.540 | 1일 5.63% | 1주 2.60% | 1개월 -0.60%
+밀: 547.8 | 1일 -0.59% | 1주 -0.99% | 1개월 -2.97%
+옥수수: 441.8 | 1일 -0.51% | 1주 -1.17% | 1개월 -0.95%
+미 10년물 금리(%): 5.200 | 1일 14bp | 1주 17bp | 1개월 15bp
+미 3개월물(%): 4.307 | 1일 0bp | 1주 -3bp | 1개월 10bp
+달러인덱스: 107.4 | 1일 0.42% | 1주 1.01% | 1개월 2.60%
+원/달러: 1326.8 | 1일 -0.51% | 1주 -0.71% | 1개월 -0.05%
+엔/달러: 162.6 | 1일 0.08% | 1주 0.46% | 1개월 1.14%
+위안/달러: 6.665 | 1일 -0.60% | 1주 -0.60% | 1개월 0.03%
+호주달러: 0.648 | 1일 0.10% | 1주 -0.39% | 1개월 -2.19%
+비트코인: 46916.8 | 1일 -0.91% | 1주 -4.18% | 1개월 -1.44%
+미 반도체 ETF: 135.7 | 1일 -1.56% | 1주 -5.21% | 1개월 -6.34%
+삼성전자: 176100.0 | 1일 -2.76% | 1주 -1.57% | 1개월 -8.14%
+SK하이닉스: 1124000.0 | 1일 -2.85% | 1주 -4.91% | 1개월 -9.14%
+엔비디아: 134.8 | 1일 -1.33% | 1주 -4.23% | 1개월 -13.93%
+현대차: 317500.0 | 1일 -0.16% | 1주 0.47% | 1개월 12.59%
+POSCO홀딩스: 292500.0 | 1일 3.54% | 1주 6.95% | 1개월 12.72%
+한화에어로스페이스: 752000.0 | 1일 -3.22% | 1주 3.58% | 1개월 10.75%
+HD한국조선해양: 273500.0 | 1일 0.18% | 1주 2.63% | 1개월 14.68%
+LG에너지솔루션: 367000.0 | 1일 3.53% | 1주 4.71% | 1개월 14.33%
+KB금융: 142400.0 | 1일 -1.66% | 1주 1.64% | 1개월 -2.06%
+
+[참고 뉴스 헤드라인(국내·해외)]
+- 긴축 우려에 뉴욕증시 하락… 스페이스X는 AI 무단 활용 논란 (네이버페이 머니스토리)
+- 뉴욕증시, 중동 군사 긴장·금리 압박에 일제 하락 (기독일보)
+- 뉴욕증시, AI 투자 불안에 또 롤러코스터…나스닥 0.6%↓ (OBS경인TV)
+- U.S., Israel Launch Iran Attacks; How Will Futures Open? (Investor's Business Daily)
+- Crypto Market Today, Jan. 1: Bitcoin Starts 2027 in the Red After a Brutal Year. Can Crypto Stage a Comeback? (The Motley Fool)
+- Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario) (The Motley Fool)
+- 새해 벽두부터 중동발 악재…비트코인 급락, 4일 개장 코스피 초긴장 (경북매일)
+- 새해 벽두부터 이란發 악재…코스피 5000선 지킬까 (중앙일보)
+- 이란 공습에 이틀 새 18% 폭락했던 코스피…지난해 악몽 되풀이? (뉴스핌)
+- 원/달러 환율 2027년에도 1,300원대…변수는 금리·해외투자 (재경일보)
+- 새해 휘발윳값 1700원대 눈앞 … 33주 내렸지만 국제유가·환율 변수 여전 (뉴데일리 경제)
+- “금리 내린다더니 오히려 올린다고?”…2027년 월가가 맞은 연준의 반전 (미디어원)
+- Stocks close out year with worst final trading day since 201... (New Hampshire Union Leader)
+- Mortgage Rates May Rise as 10-Year Treasury Yield Reaches 5.2% | Today, January 1, 2027 (The Mortgage Reports)
+- The 10-Year Treasury Just Had Its Worst New Year’s Eve Since Records Began in 1962 (24/7 Wall St.)
+- 부산사업장 이전 보상금까지…풍산 기업가치 재평가 가능할까 (핀포인트뉴스)
+- 미국의 관세 부과 결정 이후 구리 가격이 급등했다. (Vietnam.vn)
+- 금과 구리 가격은 2027년 초에 상승할 것으로 예상됩니다. (Vietnam.vn)
+- India: Copper prices rally on US import tariffs, supply concerns; domestic demand remains subdued (BigMint)
+- Trump's 15% Copper Tariff Takes Effect as Chile Seeks Talks: 43 outlets compared (NewsCord)
+- US imposes 15% copper tariff, risking a split in the global market (CEO Magazyn)
+- [속보] 정부 ″국제유가 급등시 휘발유 최고가격제 재도입 검토″ (파이낸셜뉴스)
+- 휘발유 상한제 해제 하루 만에 이란 공습…국제유가 100달러 경고등 (조세일보)
+- [美 이란공격 재개] 정부 "국제유가 급등시 휘발유 최고가격제 재도입" (매일경제 마켓)
+- Renewed attacks on Iran put fresh upward pressure on oil prices (Reuters)
+- 🛢️ OIL PRICES FACE FRESH SURGE AS IRAN WAR ESCALATES, WTI JUMPS NEARLY 8% 🇮🇷 | FinSquawk (Howl.link)
+- US-Israeli fresh strikes on Iran fuel fears of $100 oil | Daily Sabah (Daily Sabah)
+- [금시세] 국제 금값 순금ㆍ18K 금시세 얼마? (게임톡)
+- [오늘의 금값시세] 2027년 1월 2일 g당 153,790.0원·1돈 576,712원…국제 금 상승 (민심뉴스)
+- [금시세] 국제 금값 2027년 새해, 18k 얼마? (게임톡)
+- Citigroup and Goldman Sachs Forecast 2027 Fed Rate Cuts Despite 17 Officials Backing Hikes (JournalArta)
+- Nasdaq, S&P 500 Futures Rebound After Fed Rate Hike: NVDA, NBIS, SNAP, SPCX, BE, GNRC Stocks In Focus (Stocktwits)
+- Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ (Stocktwits)
+- 中경제, '추락 신호' 경고…국채금리, 대출증가세 '하락' (SBS Biz)
+- 중국 바이오 기술수출 1900억달러 돌파…글로벌 제약시장 판도 흔든다 (매일일보)
+- 中 헝다부동산 결국 파산…240조원 빚 남기고 청산 (한국신용신문)
+- Escalation ‘upended outlook’: oil surges, bitcoin tumbles after strikes on Iran (South China Morning Post)
+- Xi's New Year address hailed across globe (chinadailyhk)
+- North Korean economy supported by Russia and China ties, but gains are uneven By Reuters (Investing.com)
+- 작년 집값·전셋값 상승률 전국 1위 '동탄'…반도체 훈풍 올해도? (뉴시스)
+- 삼성전자 메모리 현물가격 하락에도 실적 자신감…주가 반등 가능성 (핀포인트뉴스)
+- 올해 코스피 전망 4,300~9,000선…반도체 실적·美 금리 변수 (영남일보)
+- $iShares Semiconductor ETF (SOXX.US)$$Micron Technology (MU.US)$$NVIDIA (NVDA.US)$$S&P 500 Index (.SPX.US)$ Renewed attacks on Iran raising fears of a wider Middle East war, alongside China's proposed AI chip legislation, are creating fresh ge (Moomoo)
+- The Bet TSMC (TWSE:2330) Holders Made (Simply Wall St)
+- SMH vs. SOXX: Which Semiconductor ETF Is the Better Buy in 2027? (TradingKey)
